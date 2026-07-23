@@ -1,0 +1,16 @@
+hiphopcharts\ui\TampilUserFrame.class
+hiphopcharts\ui\TambahChartFrame.class
+hiphopcharts\dao\ChartEntryDAO.class
+hiphopcharts\ui\TampilChartFrame.class
+hiphopcharts\dao\UserDAO.class
+hiphopcharts\ui\TambahUserFrame.class
+hiphopcharts\ui\TambahArtistFrame.class
+hiphopcharts\model\ChartEntry.class
+hiphopcharts\model\User.class
+hiphopcharts\db\DBConnection.class
+Main.class
+hiphopcharts\ui\DefaultListCellRendererArtist.class
+hiphopcharts\model\Artist.class
+hiphopcharts\dao\ArtistDAO.class
+hiphopcharts\ui\TampilArtistFrame.class
+hiphopcharts\ui\MainMenu.class
